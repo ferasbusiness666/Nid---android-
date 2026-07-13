@@ -1,7 +1,8 @@
 {
   "expo": {
     "name": "Markdown Studio",
-    "slug": "markdown-studio",
+    "slug": "nid-phone",
+    "owner": "feroomon10400s-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -34,6 +35,11 @@
           }
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "bbfc0524-6007-4f4a-a51e-44bd410af0d8"
+      }
+    }
   }
 }
